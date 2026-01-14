@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# PyCharm
+.idea/
+
+# Envs
+.venv/
+venv/
+env/
+
+# Logs / outputs
+log/
+logs/
+output/
+outputs/
+pretrained_output/
+
+# Datasets / large artifacts (按需保留/删除)
+*.ply
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+
+# OS
+.DS_Store
